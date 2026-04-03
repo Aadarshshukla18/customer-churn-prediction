@@ -176,7 +176,7 @@ If you have any questions or suggestions, feel free to reach out.
 
 ## 👨 Author
 
-## Aadarsh shukla (Data Scientist)
+##    🎯 Aadarsh shukla (Data Scientist)
 ---
 
 ⭐ If you like this project, don’t forget to give it a star!
